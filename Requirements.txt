@@ -1,5 +1,6 @@
-streamlit
+@"streamlit
 nltk
 scikit-learn
 pandas
 numpy
+"@ | Out-File -FilePath requirements.txt
